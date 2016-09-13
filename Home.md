@@ -1,10 +1,10 @@
-**Work to be done** (from TS-EAS 2016-2017 Plan)
-A. Assessment of Beta standards and results of 2011 Brussels meeting
-B. Re-identification of need, purpose, and goals of schema
-C. Analysis of ISDF
-D. Prepare recommendation: new schema, extension schema, etc.
-E. Evaluation of process: recommendation for other proposed schema initiatives 2017-2018?
-
-**Examples**
-Functions in ISAAR(CPF) records (Dutch): [The Netherlands - National Archives - Actors register](https://actorenregister.nationaalarchief.nl/)
+**Work to be done** (from TS-EAS 2016-2017 Plan)  
+A. Assessment of Beta standards and results of 2011 Brussels meeting  
+B. Re-identification of need, purpose, and goals of schema  
+C. Analysis of ISDF  
+D. Prepare recommendation: new schema, extension schema, etc.  
+E. Evaluation of process: recommendation for other proposed schema initiatives 2017-2018?  
+  
+**Examples**  
+Functions in ISAAR(CPF) records (Dutch): [The Netherlands - National Archives - Actors register](https://actorenregister.nationaalarchief.nl/)  
 Functions in retention schemas (Dutch): [The Netherlands - DocDirekt - Bank of actions](http://www.handelingenbank.info/hb.php)
