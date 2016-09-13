@@ -1,5 +1,5 @@
 **Work to be done** (from TS-EAS 2016-2017 Plan)  
-A. Assessment of Beta standards and results of 2011 Brussels meeting  
+A. Assessment of Beta standards and results of 2013 Brussels meeting  
 B. Re-identification of need, purpose, and goals of schema  
 C. Analysis of ISDF  
 D. Prepare recommendation: new schema, extension schema, etc.  
