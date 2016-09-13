@@ -7,6 +7,7 @@ E. Evaluation of process: recommendation for other proposed schema initiatives 2
   
 **Examples**  
 Description; Country; Organisation; Source  
+Examples of functions in ISDF (multiple languages): France; ICA; [ISDF (from page 37)](http://www.ica.org/en/isdf-international-standard-describing-functions]  
 Functions descriptions case studies (English): United States; SAA; [Ad Hoc EAC-F incubator group report](https://www.dropbox.com/s/orvr8z2ap5kixh9/Compilation20151201.pdf?dl=0)  
 Functions in ISAAR(CPF) records (Dutch): [The Netherlands; National Archives; Actors register](https://actorenregister.nationaalarchief.nl/)  
 Functions in retention schemas (Dutch): [The Netherlands; DocDirekt; Bank of actions](http://www.handelingenbank.info/hb.php)  
