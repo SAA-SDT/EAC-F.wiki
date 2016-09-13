@@ -6,7 +6,7 @@ D. Prepare recommendation: new schema, extension schema, etc.
 E. Evaluation of process: recommendation for other proposed schema initiatives 2017-2018?  
   
 **Examples**  
-Country; Organisation; Source
+Description; Country; Organisation; Source  
 Functions in ISAAR(CPF) records (Dutch): [The Netherlands; National Archives; Actors register](https://actorenregister.nationaalarchief.nl/)  
 Functions in retention schemas (Dutch): [The Netherlands; DocDirekt; Bank of actions](http://www.handelingenbank.info/hb.php)  
 Functions of a university (German): [Germany; Bayreuth University; Research functions in ISDF](http://findbuch.uni-bayreuth.de/Funktionen_HTML/Funktion_Forschung/)
