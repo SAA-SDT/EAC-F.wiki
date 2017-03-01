@@ -7,6 +7,7 @@ E. Evaluation of process: recommendation for other proposed schema initiatives 2
   
 **Examples**  
 Description; Country; Organisation; Source  
+Functions in Manitoba Archival Information Network: Canada; University of Manitoba; [Database](https://main.lib.umanitoba.ca/function/browse)  
 Examples of functions in ISDF (multiple languages): France; ICA; [ISDF (from page 37)](http://www.ica.org/en/isdf-international-standard-describing-functions)  
 Functions descriptions case studies (English): United States; SAA; [Ad Hoc EAC-F incubator group report](https://www.dropbox.com/s/orvr8z2ap5kixh9/Compilation20151201.pdf?dl=0)  
 Functions in ISAAR(CPF) records (Dutch): [The Netherlands; National Archives; Actors register](https://actorenregister.nationaalarchief.nl/)  
