@@ -15,4 +15,5 @@ Functions in ISAAR(CPF) records (Dutch): [The Netherlands; National Archives; Ac
 Functions in retention schemas (Dutch): [The Netherlands; DocDirekt; Bank of actions](http://www.handelingenbank.info/hb.php)  
 Functions in information architecture (Dutch): [The Netherlands; Architects Board for Higher Education; Corporate functions in higher education (HORA)] (http://www.wikixl.nl/wiki/hora/index.php/Alle_bedrijfsfuncties)  
 Functions in information architecture (Dutch): [The Netherlands; Interprovincial Assembly; Provincial corporate functions (PETRA)] (http://www.wikixl.nl/wiki/petra/index.php/Functies,_organisatie,_personeel_en_besturing)  
+Functions in information architecture (Dutch): [The Netherlands; Quality Institute for Municipal Government in the Netherlands (KING); Municipal corporate functions and processes, process types and hierarchy (GEMMA)] (http://www.gemmaonline.nl/index.php/Procesarchitectuur_Proceshi%C3%ABrarchie)
 Functions of a university (German): [Germany; Bayreuth University; Research functions in ISDF](http://findbuch.uni-bayreuth.de/Funktionen_HTML/Funktion_Forschung/)
