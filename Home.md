@@ -14,6 +14,7 @@ Functions descriptions case studies (English): United States; SAA; [Ad Hoc EAC-F
 Functions in ISAAR(CPF) records (Dutch): [The Netherlands; National Archives; Actors register](https://actorenregister.nationaalarchief.nl/)  
 Functions in ISAAR(CPF) records (Dutch): [The Netherlands; National Archives; Actors register as EAC-CPF Open Data](http://www.gahetna.nl/over-ons/open-data/actorenregister)  
 Functions in retention schemas (Dutch): [The Netherlands; DocDirekt; Bank of actions](http://www.handelingenbank.info/hb.php)  
+Functions in retention schemas (Dutch): [The Netherlands; Association of Provinces in the Netherlands (IPO); Provisa](https://accprovisa.gbo-provincies.nl/Modules/Processen/Processen.aspx)  
 Functions in information architecture (Dutch): [The Netherlands; Architects Board for Higher Education; Corporate functions in higher education (HORA)](http://www.wikixl.nl/wiki/hora/index.php/Alle_bedrijfsfuncties)  
 Functions in information architecture (Dutch): [The Netherlands; Interprovincial Assembly; Provincial corporate functions (PETRA)](http://www.wikixl.nl/wiki/petra/index.php/Functies,_organisatie,_personeel_en_besturing)  
 Functions in information architecture (Dutch): [The Netherlands; Quality Institute for Municipal Government in the Netherlands (KING); Municipal corporate functions and processes, process types and hierarchy (GEMMA)](http://www.gemmaonline.nl/index.php/Procesarchitectuur_Proceshi%C3%ABrarchie)  
